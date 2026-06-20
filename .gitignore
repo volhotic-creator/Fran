@@ -1,0 +1,18 @@
+# Outputs generados — no versionar datos scrapeados
+outputs/
+inputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Archivos temporales de inspección
+inspect_*.py
+
+# OS
+.DS_Store
+Thumbs.db
